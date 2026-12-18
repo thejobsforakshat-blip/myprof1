@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akshat Mishra portfolio</title>
+<meta name="claude:search" content="Minimal, moody portfolio of a reel and video editor built around one showreel. A dark oxblood page with film grain, an elegant serif name and a single video to play, with a quiet invitation to ask for the full cuts and contact details. Also known as a showreel page or video editor one-pager.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#140809;--deep:#0C0405;--wine:#3A1216;--bone:#EDE6DA;--mute:#B7A898;--dim:#7E6E64;--ember:#FF4A2A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--bone);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ember);outline-offset:4px}
+.band{padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(1100px 700px at 50% 58%,var(--wine),var(--bg) 68%)}
+.top{display:flex;justify-content:space-between;align-items:center;padding-block:22px;gap:16px}
+.top b{font:500 13px Inter;letter-spacing:.32em;color:var(--mute)}
+.top a{text-decoration:none;color:var(--mute);font-size:15px;padding:10px 0}
+.top a:hover{color:var(--bone)}
+.mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-block:24px 56px}
+.hero h1{font-size:clamp(40px,6vw,52px);letter-spacing:.18em;padding-left:.18em;opacity:0;animation:rise 1.6s .2s ease forwards}
+.role{font:italic 500 clamp(22px,2.4vw,28px) "Cormorant Garamond",Georgia,serif;color:var(--mute);margin-top:8px;opacity:0;animation:rise 1.4s .7s ease forwards}
+.rule{width:120px;height:1px;background:var(--ember);margin:26px auto;transform:scaleX(0);animation:draw 1.2s 1.1s ease forwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes draw{to{transform:scaleX(1)}}
+</style>
+<header class="hero band">
+  <div class="top wrap" style="width:100%"><b>A · M</b><a href="#contact">Contact</a></div>
+  <div class="mid">
+    <h1>AKSHAT MISHRA</h1>
+    <div class="role">reel &amp; video editor</div>
+    <div class="rule"></div>
+
+<style>
+.screen{position:relative;width:min(1040px,100%);aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 1px rgba(237,230,218,.08);opacity:0;animation:rise 1.6s 1.3s ease forwards}
+.screen video{width:100%;height:100%;display:block;object-fit:cover}
+.veil{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;border:0;padding:0;width:100%;background:linear-gradient(rgba(20,8,9,.55),rgba(20,8,9,.82));color:var(--bone);transition:opacity .6s}
+.veil img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(3px) saturate(.6) brightness(.55);transform:scale(1.04);z-index:-1}
+.ring{width:96px;height:96px;border-radius:50%;border:1px solid rgba(237,230,218,.5);display:grid;place-items:center;transition:transform .4s,border-color .4s}
+.ring::after{content:"";margin-left:6px;border-left:22px solid var(--bone);border-block:13px solid transparent}
+.veil:hover .ring{transform:scale(1.08);border-color:var(--ember)}
+.veil span{font:500 13px Inter;letter-spacing:.3em;color:var(--mute)}
+.veil.gone{opacity:0;pointer-events:none}
+.tease{margin-top:28px;color:var(--dim);font-size:15px;letter-spacing:.04em;opacity:0;animation:rise 1.4s 1.8s ease forwards}
+.tease i{font-style:normal;color:var(--mute)}
+</style>
+    <div class="screen">
+      <video id="v" src="reel.mp4" poster="poster.jpg" playsinline preload="metadata"></video>
+      <button class="veil" id="play" aria-label="Play the showreel"><img src="poster.jpg" alt=""><div class="ring"></div><span>PLAY REEL · 1:33</span></button>
+    </div>
+    <p class="tease"><i>7 films</i> · <i>6 styles</i> · <i>1 reel</i> — the rest stays unseen until you ask.</p>
+  </div>
+</header>
+
+<style>
+.words{background:var(--deep);padding-block:clamp(56px,9vw,120px);text-align:center}
+.words p{margin:0 auto;max-width:30ch;font:italic 500 clamp(30px,4vw,44px)/1.25 "Cormorant Garamond",Georgia,serif;color:var(--bone)}
+.words p em{color:var(--ember);font-style:italic}
+.styles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:34px;color:var(--dim);font-size:15px;letter-spacing:.06em}
+</style>
+<section class="band words">
+  <p>Every cut is a choice about what you see, and what you <em>don't</em>.</p>
+  <div class="styles"><span>Cinematic 3D</span><span>Paper collage</span><span>Stop-motion</span><span>Hand-drawn cartoon</span><span>2D explainer</span><span>Motion graphics</span></div>
+</section>
+
+<style>
+.contact{padding-block:clamp(56px,8vw,110px);background:radial-gradient(800px 500px at 50% 100%,var(--wine),var(--bg) 70%)}
+.contact .wrap{display:grid;justify-items:center;text-align:center;gap:14px}
+.contact h2{font-size:clamp(36px,5vw,52px)}
+.contact p{color:var(--mute);margin:0 0 18px}
+.way{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
+.way a{font:500 clamp(18px,2.2vw,22px) Inter;text-decoration:none;border-bottom:1px solid rgba(237,230,218,.25);padding-bottom:4px;overflow-wrap:anywhere}
+.way a:hover{border-color:var(--ember)}
+.way button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid rgba(237,230,218,.3);background:transparent;color:var(--mute);font-size:14px}
+.way button:hover{color:var(--bone);border-color:var(--ember)}
+footer{text-align:center;color:var(--dim);font-size:13px;letter-spacing:.2em;padding-block:26px;background:var(--bg)}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Curious?</h2>
+  <p>Full projects, breakdowns and new briefs, on request.</p>
+  <div class="way"><a href="mailto:akshatmishra619@gmail.com">akshatmishra619@gmail.com</a><button data-copy="akshatmishra619@gmail.com">Copy</button></div>
+  <div class="way"><a href="tel:+917000092007">+91 70000 92007</a><button data-copy="+917000092007">Copy</button></div>
+</div></section>
+<footer>© 2026 AKSHAT MISHRA</footer>
+
+<script>
+{
+const v = document.getElementById('v'), play = document.getElementById('play');
+play.addEventListener('click', () => { play.classList.add('gone'); v.controls = true; v.play().catch(() => {}); });
+v.addEventListener('ended', () => { play.classList.remove('gone'); v.controls = false; v.currentTime = 0; });
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; } catch { b.textContent = 'Select to copy'; } setTimeout(() => b.textContent = 'Copy', 1800); }));
+}
+</script>
+</body>
+</html>
